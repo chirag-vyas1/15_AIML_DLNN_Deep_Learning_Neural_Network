@@ -1,0 +1,10 @@
+*.h5
+*.zip
+*.rar
+*.pkl
+*.joblib
+creditcard.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
